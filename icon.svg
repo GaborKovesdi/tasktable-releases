@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!--
+    tasktable app icon — the source the icon set is generated from:
+        npx tauri icon src-tauri/icons/source/app-icon.svg
+
+    Built to the shared icon system (design/icon-system.md): a paper tile whose
+    ink frame is part of the drawing, one stroke weight, square ends, and only
+    horizontal and vertical lines.
+
+    The glyph is a table, and the frame is its border: a header rule and two
+    row rules run frame to frame, and the key column's divider drops from the
+    header to the bottom edge — the row-number column the grid itself has.
+
+    Every line axis sits on a cell centre (64k + 32) and the stroke is one cell
+    wide, so with square ends every edge lands on a multiple of 64: whole pixels
+    at 16, 32, 48 and 64px. The cost is the last row: twelve cells inside the
+    frame cannot be split evenly by one-cell rules, so it is one cell taller than
+    the others.
+  -->
+  <rect x="96" y="96" width="832" height="832" rx="96" fill="#ffffff" stroke="#111111" stroke-width="64"/>
+  <g fill="none" stroke="#111111" stroke-width="64" stroke-linecap="square">
+    <path d="M96 288H928"/>
+    <path d="M96 480H928"/>
+    <path d="M96 672H928"/>
+    <path d="M352 288V928"/>
+  </g>
+</svg>
