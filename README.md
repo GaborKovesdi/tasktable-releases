@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.9/tasktable_0.1.9_x64-setup.exe"><b>Download for Windows</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.9/tasktable_0.1.9_universal.dmg"><b>Download for macOS</b></a>
+  <a href="https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.10/tasktable_0.1.10_x64-setup.exe"><b>Download for Windows</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.10/tasktable_0.1.10_universal.dmg"><b>Download for macOS</b></a>
     <br>
-  <sub>Version 0.1.9 · 14 December 2026 · <a href="CHANGELOG.md">What's new</a> · <a href="https://github.com/GaborKovesdi/tasktable-releases/releases">All releases</a></sub>
+  <sub>Version 0.1.10 · 14 December 2026 · <a href="CHANGELOG.md">What's new</a> · <a href="https://github.com/GaborKovesdi/tasktable-releases/releases">All releases</a></sub>
 </p>
 
 ---
@@ -39,16 +39,16 @@ It runs entirely on your computer. There is no account, no server and no sync: y
 
 ### Windows 10 and 11
 
-1. Download **[tasktable_0.1.9_x64-setup.exe](https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.9/tasktable_0.1.9_x64-setup.exe)**.
+1. Download **[tasktable_0.1.10_x64-setup.exe](https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.10/tasktable_0.1.10_x64-setup.exe)**.
 2. Run it. It installs for your user account only, so it does not ask for administrator rights.
 3. Windows may say **"Windows protected your PC"**, because the installer is not code-signed. Click **More info**, then **Run anyway**.
 
-Prefer an MSI package? Use [tasktable_0.1.9_x64_en-US.msi](https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.9/tasktable_0.1.9_x64_en-US.msi) instead.
+Prefer an MSI package? Use [tasktable_0.1.10_x64_en-US.msi](https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.10/tasktable_0.1.10_x64_en-US.msi) instead.
 
 
 ### macOS
 
-1. Download **[tasktable_0.1.9_universal.dmg](https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.9/tasktable_0.1.9_universal.dmg)**. It is one build for both Apple Silicon and Intel Macs.
+1. Download **[tasktable_0.1.10_universal.dmg](https://github.com/GaborKovesdi/tasktable-releases/releases/download/v0.1.10/tasktable_0.1.10_universal.dmg)**. It is one build for both Apple Silicon and Intel Macs.
 2. Open it and drag **tasktable** into **Applications**.
 3. The app is not notarized by Apple, so macOS blocks the first start. Open **System Settings → Privacy & Security** and click **Open Anyway**.
 
